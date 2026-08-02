@@ -41,6 +41,7 @@ export const navItems: NavItem[] = [
 
 export const skillsList: string[] = [
   'Python',
+  'YOLO11',
   'YOLOv8',
   'TensorFlow',
   'OpenCV',
@@ -58,7 +59,7 @@ export const skillsList: string[] = [
 export const skillCategories: SkillCategory[] = [
   {
     category: 'Computer Vision & Deep Learning',
-    skills: ['YOLOv8', 'TensorFlow', 'OpenCV', 'EasyOCR', 'Model Evaluation'],
+    skills: ['YOLO11', 'YOLOv8', 'TensorFlow', 'OpenCV', 'EasyOCR', 'Model Evaluation'],
   },
   {
     category: 'LLMs & AI Architecture',
@@ -136,11 +137,11 @@ export const projects: ProjectItem[] = [
   },
   {
     id: 'proj-3',
-    title: 'Real-Time Hand Gesture Recognition',
+    title: 'Hand Number & Sign Detection',
     description:
-      'Curated a custom hand gesture dataset, handled annotation and preprocessing, trained a YOLOv8 detection model, and deployed live webcam inference — owning the entire ML lifecycle without relying on pre-packaged datasets.',
-    technologies: ['YOLOv8', 'OpenCV', 'Python', 'Streamlit'],
-    sourceCode: 'https://github.com/omarsamy1995',
+      'Real-time hand sign and digit recognition (0–9) powered by a fine-tuned Ultralytics YOLO11 model, OpenCV snapshot acquisition with a 5-second countdown timer, automatic class label mapping, and an interactive Streamlit dashboard.',
+    technologies: ['YOLO11', 'OpenCV', 'Streamlit', 'Python'],
+    sourceCode: 'https://github.com/omarsamy1995/sign_detection',
     liveDemo: '',
     imageUrl:
       'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80',
