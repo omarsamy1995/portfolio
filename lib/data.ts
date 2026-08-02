@@ -47,8 +47,10 @@ export const skillsList: string[] = [
   'OpenCV',
   'EasyOCR',
   'LLaMA 3',
+  'Qwen2.5-Coder',
   'FastAPI',
   'Streamlit',
+  'SQLite',
   'Docker',
   'Git',
   'Data Visualisation',
@@ -63,11 +65,11 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     category: 'LLMs & AI Architecture',
-    skills: ['LLaMA 3', 'Pipeline Design', 'Data Visualisation'],
+    skills: ['LLaMA 3', 'Qwen2.5-Coder', 'Pipeline Design', 'Data Visualisation'],
   },
   {
     category: 'Backend & Deployment',
-    skills: ['Python', 'FastAPI', 'Streamlit', 'Docker', 'Git'],
+    skills: ['Python', 'FastAPI', 'Streamlit', 'SQLite', 'Docker', 'Git'],
   },
 ];
 
@@ -113,6 +115,17 @@ export const education: EducationItem[] = [
 export const projects: ProjectItem[] = [
   {
     id: 'proj-1',
+    title: 'Enterprise Text-to-SQL Analytics Engine',
+    description:
+      'Agentic natural language to SQL translation & analytics engine powered by Qwen2.5-Coder & FastAPI. Features automated query repair with self-correction retry loops, read-only security guardrails, multi-lingual NL parsing (English & Arabic), executive business summaries, and interactive Plotly visual analytics.',
+    technologies: ['FastAPI', 'Streamlit', 'Qwen2.5-Coder', 'SQLite', 'Ollama', 'Python', 'Plotly'],
+    sourceCode: 'https://github.com/omarsamy1995/Tex_TO_SQL_Chatbot',
+    liveDemo: '',
+    imageUrl: '/text_to_sql_dashboard.jpg',
+    featured: true,
+  },
+  {
+    id: 'proj-2',
     title: 'Arabic License Plate Recognition System',
     description:
       'Engineered a two-stage detection pipeline: YOLOv8 locates the plate region with high spatial precision; a custom EasyOCR post-processing layer extracts and normalises Arabic characters — handling the specific ambiguities that off-the-shelf OCR fails on.',
@@ -124,7 +137,7 @@ export const projects: ProjectItem[] = [
     featured: true,
   },
   {
-    id: 'proj-2',
+    id: 'proj-3',
     title: '7-Class Vehicle Type Classifier',
     description:
       'Designed a full training pipeline from scratch: data collection, augmentation, stratified splitting, class-balanced evaluation, and validation monitoring — not a transfer-learning shortcut, but a ground-up understanding of how models are properly built.',
@@ -136,7 +149,7 @@ export const projects: ProjectItem[] = [
     featured: true,
   },
   {
-    id: 'proj-3',
+    id: 'proj-4',
     title: 'Hand Number & Sign Detection',
     description:
       'Real-time hand sign and digit recognition (0–9) powered by a fine-tuned Ultralytics YOLO11 model, OpenCV snapshot acquisition with a 5-second countdown timer, automatic class label mapping, and an interactive Streamlit dashboard.',
@@ -148,7 +161,7 @@ export const projects: ProjectItem[] = [
     featured: true,
   },
   {
-    id: 'proj-4',
+    id: 'proj-5',
     title: 'Automated Telegram Subscription Store',
     description:
       'Enterprise-grade automated Telegram bot store selling digital subscriptions with atomic wallet management, AES-256 encrypted inventory control, RBAC security, and a real-time Next.js admin dashboard.',
