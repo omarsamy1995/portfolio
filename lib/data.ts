@@ -155,8 +155,7 @@ export const projects: ProjectItem[] = [
     technologies: ['FastAPI', 'Aiogram 3', 'Next.js 15', 'PostgreSQL', 'Redis', 'Docker'],
     sourceCode: 'https://github.com/omarsamy1995/TelegramBot',
     liveDemo: '',
-    imageUrl:
-      'https://images.unsplash.com/photo-1614680376593-902f749f7edc?w=800&q=80',
+    imageUrl: '/telegram_store.jpg',
     featured: true,
   },
 ];
