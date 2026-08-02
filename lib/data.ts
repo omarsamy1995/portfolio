@@ -146,6 +146,18 @@ export const projects: ProjectItem[] = [
       'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80',
     featured: true,
   },
+  {
+    id: 'proj-4',
+    title: 'Automated Telegram Subscription Store',
+    description:
+      'Enterprise-grade automated Telegram bot store selling digital subscriptions with atomic wallet management, AES-256 encrypted inventory control, RBAC security, and a real-time Next.js admin dashboard.',
+    technologies: ['FastAPI', 'Aiogram 3', 'Next.js 15', 'PostgreSQL', 'Redis', 'Docker'],
+    sourceCode: 'https://github.com/omarsamy1995/TelegramBot',
+    liveDemo: '',
+    imageUrl:
+      'https://images.unsplash.com/photo-1614680376593-902f749f7edc?w=800&q=80',
+    featured: true,
+  },
 ];
 
 export const certifications: CertificationItem[] = [
